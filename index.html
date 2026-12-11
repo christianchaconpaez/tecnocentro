@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <!-- CHECKLIST POR CLIENTE: 1) WhatsApp: variable WSP al final del archivo. 2) title, meta description y og:* (sin nombrar el mall actual). 3) canonical, og:url y og:image con el dominio real (URL completa). 4) JSON-LD: nombre, teléfono y rango de precios. 5) Instagram: buscar "instagram.com/" (3 lugares). 6) Bloques "Hoy encuéntranos" y "Próximas ubicaciones". 7) Productos e imágenes en img/. 8) Texto SEO y FAQ: solo paquete Full. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cargadores, celulares y accesorios tecnológicos en Santiago | Tecnocentro</title>
+    <meta name="description"
+        content="Cargadores USB-C, celulares, accesorios para celular, soportes para laptop y celular, lámparas USB y baterías externas en Santiago. Mira dónde está nuestro stand hoy y consúltanos por WhatsApp.">
+    <meta name="keywords"
+        content="cargadores USB-C Santiago, celulares Santiago, accesorios para celular Santiago, soportes para laptop Santiago, lámparas USB, tienda tecnología Santiago, Tecnocentro">
+    <meta property="og:title" content="Cargadores, celulares y accesorios tecnológicos en Santiago | Tecnocentro">
+    <meta property="og:description"
+        content="Cargadores, celulares y accesorios tecnológicos. Soportes, lámparas USB y baterías externas. Mira dónde estamos hoy.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.tecnocentro.cl/img/tecnocentro/hero.webp">
+    <meta property="og:url" content="https://www.tecnocentro.cl/">
+    <link rel="canonical" href="https://www.tecnocentro.cl/">
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Tecnocentro","description":"Cargadores USB-C, celulares, accesorios para celular, soportes para laptop y celular, lámparas USB y baterías externas en Santiago.","address":{"@type":"PostalAddress","addressLocality":"Santiago","addressRegion":"Región Metropolitana","addressCountry":"CL"},"telephone":"+56912345678","priceRange":"$12.990 - $299.990"}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        :root {
+            --color: #1E4A7A;
+            --color-suave: #E8EFF7;
+            --crema: #F8FAFC;
+            --arena: #E2E8F0;
+            --texto: #0F172A;
+            --muted: #64748B
+        }
+
+        body {
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            color: var(--texto);
+            background: #fffdfb
+        }
+
+        h1,
+        h2,
+        h3,
+        .serif {
+            font-family: "Archivo", system-ui, sans-serif;
+            font-weight: 600;
+            letter-spacing: -.01em;
+            line-height: 1.08
+        }
+
+        .navbar .nav-link {
+            font-weight: 500;
+            color: #475569
+        }
+
+        .navbar .nav-link:hover {
+            color: var(--color)
+        }
+
+        .navbar-brand {
+            font-family: "Archivo", system-ui, sans-serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--color)
+        }
+
+        .hero {
+            background: linear-gradient(90deg, rgba(15, 23, 42, .90) 0%, rgba(15, 23, 42, .38) 60%, rgba(15, 23, 42, .25) 100%), url("img/tecnocentro/hero.webp") center / cover no-repeat;
+            padding: 7rem 0 7.5rem;
+            color: #fff;
+            min-height: 640px;
+            display: flex;
+            align-items: center
+        }
+
+        .hero h1 {
+            font-size: clamp(2.4rem, 6.5vw, 4.2rem);
+            text-shadow: 0 2px 24px rgba(0, 0, 0, .25)
+        }
+
+        .hero .lead {
+            font-size: 1.18rem;
+            max-width: 520px;
+            text-shadow: 0 1px 12px rgba(0, 0, 0, .25)
+        }
+
+        .badge-suave {
+            background: rgba(255, 255, 255, .92);
+            color: #1E4A7A;
+            border-radius: 50rem;
+            padding: .45rem .9rem;
+            font-weight: 600;
+            font-size: .85rem
+        }
+
+        .donde {
+            background: rgba(255, 255, 255, .97);
+            color: var(--texto);
+            border-radius: 1.5rem;
+            padding: 1.6rem 1.7rem;
+            box-shadow: 0 18px 45px rgba(0, 0, 0, .22);
+            border: 0
+        }
+
+        .donde .lugar {
+            font-family: "Archivo", system-ui, sans-serif;
+            font-size: clamp(1.6rem, 4.5vw, 2.1rem);
+            font-weight: 700;
+            color: var(--color);
+            line-height: 1.1
+        }
+
+        .btn-marca {
+            background: var(--color);
+            border-color: var(--color);
+            color: #fff;
+            font-weight: 700;
+            border-radius: 50rem;
+            padding: .75rem 1.4rem
+        }
+
+        .btn-marca:hover {
+            background: #fff;
+            color: var(--color);
+            border-color: var(--color)
+        }
+
+        .btn-wsp {
+            background: #1fa855;
+            border-color: #1fa855;
+            color: #fff;
+            font-weight: 700;
+            border-radius: 50rem;
+            padding: .75rem 1.4rem
+        }
+
+        .btn-wsp:hover {
+            background: #178a45;
+            color: #fff
+        }
+
+        .btn-instagram {
+            font-family: "Archivo", system-ui, sans-serif;
+            font-weight: 600
+        }
+
+        .btn-claro {
+            background: #fff;
+            color: #1E4A7A;
+            font-weight: 700;
+            border-radius: 50rem;
+            padding: .75rem 1.4rem
+        }
+
+        .confianza {
+            background: var(--crema);
+            border-top: 1px solid #E2E8F0;
+            border-bottom: 1px solid #E2E8F0
+        }
+
+        .producto.card {
+            background: var(--crema);
+            border-radius: 1.4rem;
+            overflow: hidden;
+            border: 1px solid #E2E8F0;
+            transition: .25s
+        }
+
+        .producto:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 30px rgba(30, 74, 122, .14)
+        }
+
+        .producto .card-img-top {
+            aspect-ratio: 1/1;
+            object-fit: cover;
+            width: 100%
+        }
+
+        .producto .precio {
+            color: var(--color);
+            font-weight: 800;
+            font-family: "Archivo", system-ui, sans-serif;
+            font-size: 1.2rem
+        }
+
+        .ubicacion-card {
+            background: #fff;
+            border: 1px solid #CBD5E1;
+            border-radius: 1.25rem;
+            overflow: hidden;
+            transition: .25s
+        }
+
+        .ubicacion-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 30px rgba(30, 74, 122, .14)
+        }
+
+        .ubicacion-card img {
+            width: 100%;
+            aspect-ratio: 16/9;
+            object-fit: cover;
+            display: block
+        }
+
+        .ubicacion-card .ubi-nombre {
+            font-family: "Archivo", system-ui, sans-serif;
+            font-weight: 600;
+            font-size: 1.15rem;
+            line-height: 1.2
+        }
+
+        .chip {
+            background: #fff;
+            border: 1px solid #CBD5E1;
+            border-radius: 50rem;
+            padding: .35rem .85rem;
+            font-size: .88rem;
+            font-weight: 600
+        }
+
+        .flotante {
+            position: fixed;
+            right: 1rem;
+            bottom: 1rem;
+            z-index: 1030;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, .28);
+            border-radius: 50rem;
+            padding: .85rem 1.3rem
+        }
+
+        .logo-ig {
+            width: 170px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #E8EFF7;
+            box-shadow: 0 10px 28px rgba(30, 74, 122, .22)
+        }
+
+        .ig-handle {
+            font-family: "Archivo", system-ui, sans-serif;
+            font-weight: 600;
+            font-size: 1.1rem
+        }
+
+        .qr {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            background: #fff;
+            padding: 6px;
+            border: 1px solid #ddd;
+            border-radius: 1rem
+        }
+
+        footer {
+            background: #0F172A;
+            color: #E2E8F0
+        }
+
+        footer a {
+            color: #fff
+        }
+
+        @media(max-width:768px) {
+            .hero {
+                padding: 2.5rem 0 3rem;
+                min-height: 0;
+                background: linear-gradient(180deg, rgba(15, 23, 42, .15) 0%, rgba(15, 23, 42, .65) 100%), url("img/tecnocentro/hero.webp") center / cover no-repeat
+            }
+
+            .hero h1 {
+                font-size: 2.1rem
+            }
+        }
+        @media(max-width:768px) {
+            .hero .lead { font-size: 1rem }
+            .donde { padding: 1.2rem 1.3rem }
+            .producto .card-body { padding: .75rem !important }
+            .producto .card-text.small { font-size: .78rem }
+            .producto .precio { font-size: 1.05rem }
+        }
+
+        footer { padding-bottom: 4.5rem !important }
+    
+/* === TIPOGRAFÍA DEL NICHO === */
+body { font-family: "Inter", system-ui, sans-serif; font-weight: 400; }
+h1, h2, h3, h4, .display-1, .display-2, .display-3, .display-4, .display-5, .display-6 {
+  font-family: "Archivo", system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em;
+}
+p, li, a, span, small, label, input, textarea, .btn { font-family: "Inter", system-ui, sans-serif; }
+.btn, .badge, .nav-link { font-weight: 500; }
+
+</style>
+
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Dónde compro cargadores y accesorios para celular en Santiago?","acceptedAnswer":{"@type":"Answer","text":"En nuestro stand. En la sección Hoy estamos en verás el mall y las fechas actuales."}},{"@type":"Question","name":"¿Qué cargador me recomiendan para mi celular o laptop?","acceptedAnswer":{"@type":"Answer","text":"Para celular 25W a 45W USB-C, para laptop 65W GaN. Escríbenos por WhatsApp con tu modelo y te recomendamos el correcto."}}]}</script>
+</head>
+
+<body>
+
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand mb-0" href="#">
+                <img src="img/tecnocentro/logo.webp" alt="Logo Tecnocentro" width="40" height="40"
+                    class="d-inline-block rounded-circle">
+                Tecnocentro
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="#productos">Nuestros productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#donde">Dónde encontrarnos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proximos">Próximas ubicaciones</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-sm btn-wsp"
+                            href="#" data-wsp="Hola%2C%20vi%20tu%20stand%20y%20quiero%20consultar%20por"
+                            target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i>Escríbenos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--Hero Section | Estructura: section > container > rows. Cada row es independiente: edita, mueve o borra una sin tocar las demás. Sin cambios visuales: mismos IDs, clases, textos y estilos.-->
+    <section class="hero" id="hero">
+        <div class="container">
+            <!--Row principal: texto (izquierda) + tarjeta "Hoy estamos en" (derecha)-->
+            <div class="row align-items-center g-4" id="hero-row-principal">
+                <!--Columna izquierda-->
+                <div class="col-lg-7">
+                    <!--Row: título-->
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <h1 class="mt-3 mb-3">Tecnología, equipos y accesorios para tu día a día</h1>
+                        </div>
+                    </div>
+                    <!--Row: descripción-->
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <p class="lead mb-4">Cargadores, celulares, accesorios, lámparas USB y soportes para laptop y celular. Todo probado, con garantía y a buen precio. Nos encuentras en distintos malls de Santiago.</p>
+                        </div>
+                    </div>
+                    <!--Row: botones-->
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <div class="d-flex flex-wrap gap-2"><a class="btn btn-claro" href="#productos"><i
+                                        class="bi bi-bag-heart me-1"></i>Ver productos</a>
+                                <!-- <a
+                                    class="btn btn-wsp" href="#" data-wsp="Hola%2C%20vi%20tu%20stand%20y%20quiero%20consultar%20por" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-1"></i>Pregunta por WhatsApp</a> 
+                                    -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--Columna derecha-->
+                <div class="col-lg-5">
+                    <!--Row: tarjeta "Hoy estamos en"-->
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <div class="donde" id="donde">
+                                <!--Row: título de la tarjeta-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <p class="lead mb-3 fw-semibold"><i class="bi bi-geo-alt-fill me-1"></i>Hoy
+                                            encuéntranos en:</p>
+                                        <img src="img/ubicaciones/mall-plaza-vespucio.webp"
+                                            class="img-fluid w-100 rounded-3 mb-3 d-none d-md-block"
+                                            style="aspect-ratio:16/9;object-fit:cover"
+                                            alt="Mall Plaza Vespucio, La Florida" loading="lazy">
+                                    </div>
+                                </div>
+                                <!--Row: lugar-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <p class="lugar mb-2">Mall Plaza Vespucio</p>
+                                        <p class="">Primer piso, hall central.</p>
+                                    </div>
+                                </div>
+                                <!--Row: fechas / comuna-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <p class="mb-4 text-secondary"><i class="bi bi-geo-alt me-1"></i>La Florida
+                                            &nbsp;·&nbsp; <i class="bi bi-calendar-event me-1"></i>del 1 dic al 15 dic
+                                        </p>
+                                    </div>
+                                </div>
+                                <!--Row: botón Cómo llegar-->
+                                <div class="row g-0">
+                                    <div class="col-12">
+                                        <div class="d-grid gap-2"><a class="btn btn-marca btn-lg"
+                                                href="https://www.google.com/maps/search/?api=1&query=Mall+Plaza+Vespucio"
+                                                target="_blank" rel="noopener"><i class="bi bi-geo-alt me-1"></i>Cómo
+                                                llegar</a></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Franja Beige-->
+    <!--
+    <section class="confianza py-3">
+        <div class="container d-flex flex-wrap gap-3 justify-content-center small fw-semibold"><span><i class="bi bi-hand-heart me-1"></i>Probado y con garantía</span><span><i class="bi bi-whatsapp me-1"></i>Consulta por WhatsApp</span><span><i class="bi bi-geo-alt me-1"></i>Encuéntranos hoy</span></div>
+    </section>
+-->
+    <main>
+
+        <!--Nuestros Productos-->
+        <section class="py-5" id="productos">
+            <div class="container py-5">
+                <h2 class="mb-1">Nuestros productos</h2>
+                <p class="text-secondary mb-4">Precios referenciales. Consulta stock por WhatsApp.</p>
+                <div class="row g-3 g-md-4 my-1">
+                    <!-- Para editar un producto: cambia el texto, precio, foto (src) o descripción dentro de su <article>. Para agregar uno: copia un <div class="col-12..."> completo y pégalo debajo. Para quitarlo: borra ese bloque. -->
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/tecnocentro/cargador-rapido-usb-c-65w.webp" class="card-img-top" alt="Cargador rápido USB-C 65W" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Más vendido</div><h3 class="card-title h6 mb-1">Cargador rápido USB-C 65W</h3><p class="card-text precio mb-1">$19.990</p><p class="card-text small text-secondary mb-2">Cargador GaN 65W con cable trenzado USB-C. Carga laptop y celular en menos tiempo.</p></div></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/tecnocentro/audifonos-bluetooth-pro.webp" class="card-img-top" alt="Audífonos Bluetooth Pro" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Audio</div><h3 class="card-title h6 mb-1">Audífonos Bluetooth Pro</h3><p class="card-text precio mb-1">$29.990</p><p class="card-text small text-secondary mb-2">Audífonos inalámbricos con cancelación de ruido, micrófono y estuche de carga USB-C.</p></div></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/tecnocentro/lampara-led-usb-flexible.webp" class="card-img-top" alt="Lámpara LED USB flexible" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Iluminación</div><h3 class="card-title h6 mb-1">Lámpara LED USB flexible</h3><p class="card-text precio mb-1">$14.990</p><p class="card-text small text-secondary mb-2">Lámpara USB de escritorio con cuello flexible, 3 niveles de luz y puerto USB. Ideal para estudiar y trabajar.</p></div></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/tecnocentro/soporte-laptop-aluminio.webp" class="card-img-top" alt="Soporte para laptop aluminio" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Oficina / Home office</div><h3 class="card-title h6 mb-1">Soporte para laptop aluminio</h3><p class="card-text precio mb-1">$24.990</p><p class="card-text small text-secondary mb-2">Soporte de aluminio plegable y ajustable. Mejora tu postura y ventilación. Para laptops de 13" a 17".</p></div></article>
+                    </div>
+                </div>
+
+                <div class="row g-3 g-md-4 my-1">
+                    <!-- Para editar un producto: cambia el texto, precio, foto (src) o descripción dentro de su <article>. Para agregar uno: copia un <div class="col-12..."> completo y pégalo debajo. Para quitarlo: borra ese bloque. -->
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/tecnocentro/soporte-celular-ajustable.webp" class="card-img-top" alt="Soporte para celular ajustable" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Accesorios celular</div><h3 class="card-title h6 mb-1">Soporte para celular ajustable</h3><p class="card-text precio mb-1">$12.990</p><p class="card-text small text-secondary mb-2">Soporte de escritorio articulado y giratorio. Perfecto para videollamadas, ver videos y grabar.</p></div></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/tecnocentro/bateria-externa-20000mah.webp" class="card-img-top" alt="Batería externa 20.000 mAh" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Carga portátil</div><h3 class="card-title h6 mb-1">Batería externa 20.000 mAh</h3><p class="card-text precio mb-1">$27.990</p><p class="card-text small text-secondary mb-2">Power bank 20.000 mAh con USB-C y carga rápida. Hasta 4 cargas completas para tu celular.</p></div></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/tecnocentro/teclado-mouse-inalambrico.webp" class="card-img-top" alt="Teclado + Mouse inalámbrico" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Computación</div><h3 class="card-title h6 mb-1">Teclado + Mouse inalámbrico</h3><p class="card-text precio mb-1">$32.990</p><p class="card-text small text-secondary mb-2">Combo inalámbrico silencioso, ergonómico y con batería de larga duración. Para oficina y hogar.</p></div></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="card producto h-100 border-0"><img src="img/tecnocentro/celular-5g-256gb.webp" class="card-img-top" alt="Celular 5G 256GB" loading="lazy"><div class="card-body p-3"><div class="small fw-semibold text-secondary mb-1">Celulares</div><h3 class="card-title h6 mb-1">Celular 5G 256GB</h3><p class="card-text precio mb-1">$299.990</p><p class="card-text small text-secondary mb-2">Celular 5G con 256GB, cámara de alta resolución y batería de larga duración. Revisado y con garantía.</p></div></article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Próximas Ubicaciones-->
+        <section class="py-5 bg-light" id="proximos">
+            <div class="container py-5">
+                <h2 class="mb-1">Próximas ubicaciones</h2>
+                <p class="text-secondary mb-4">Nos vamos moviendo de mall en mall. Guarda esta página para saber dónde
+                    encontrarnos.</p>
+                <div class="row g-3 g-md-4">
+                    <!-- Para editar una ubicación: cambia el lugar, las fechas o la foto (src). Para agregar una: copia un <div class="col-12..."> completo. -->
+                    <div class="col-6 col-md-6 col-lg-3">
+                        <article class="card ubicacion-card h-100 border-0">
+                            <img src="img/ubicaciones/costanera-center.webp" class="card-img-top"
+                                alt="Stand en Costanera Center" loading="lazy">
+                            <div class="card-body p-3 p-md-4">
+                                <h3 class="card-title ubi-nombre mb-2"><i class="bi bi-geo-alt-fill me-1"></i>Costanera
+                                    Center</h3>
+                                <p class="card-text mb-0 text-secondary"><i class="bi bi-calendar-event me-1"></i>16 dic
+                                    al 31 dic</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-6 col-md-6 col-lg-3">
+                        <article class="card ubicacion-card h-100 border-0">
+                            <img src="img/ubicaciones/mall-plaza-egana.webp" class="card-img-top"
+                                alt="Stand en Mall Plaza Egaña" loading="lazy">
+                            <div class="card-body p-3 p-md-4">
+                                <h3 class="card-title ubi-nombre mb-2"><i class="bi bi-geo-alt-fill me-1"></i>Mall Plaza
+                                    Egaña</h3>
+                                <p class="card-text mb-0 text-secondary"><i class="bi bi-calendar-event me-1"></i>2 ene
+                                    al 15 ene</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-6 col-md-6 col-lg-3">
+                        <article class="card ubicacion-card h-100 border-0">
+                            <img src="img/ubicaciones/cenco-mall-florida-center.webp" class="card-img-top" alt="Stand en Cenco Mall Florida Center" loading="lazy">
+                            <div class="card-body p-3 p-md-4">
+                                <h3 class="card-title ubi-nombre mb-2"><i class="bi bi-geo-alt-fill me-1"></i>Cenco Mall Florida Center</h3>
+                                <p class="card-text mb-0 text-secondary"><i class="bi bi-calendar-event me-1"></i>Fecha por confirmar</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Síguenos-->
+        <section class="py-5" id="redes">
+            <div class="container">
+                <div class="row justify-content-center g-4 text-center">
+                    <div class="col-12">
+                        <a href="https://instagram.com/tecnocentro" target="_blank" rel="noopener"
+                            aria-label="Ver Instagram de Tecnocentro"><img class="logo-ig mx-auto d-block"
+                                src="img/tecnocentro/logo.webp" alt="Logo de Instagram de Tecnocentro"></a>
+                        <p class="ig-handle mt-2 mb-0">@tecnocentro</p>
+                        <p class="small text-secondary mb-0">Accesorios y tecnología en Santiago</p>
+                    </div>
+                    <div class="col-12 col-md-8 col-lg-6">
+                        <h2 class="mb-2">Síguenos para saber dónde estaremos</h2>
+                        <p class="mb-3 mx-auto" style="max-width:520px">Guarda esta página o escanea el código:
+                            <b>siempre te mostrará el lugar</b> donde estamos.
+                        </p>
+                        <a class="btn btn-marca btn-instagram" href="https://instagram.com/tecnocentro" target="_blank"
+                            rel="noopener"><i class="bi bi-instagram me-2"></i>Ver en Instagram</a>
+                    </div>
+                    <div class="col-12">
+                        <img class="qr mx-auto d-block" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAXIAAAFyAQAAAADAX2ykAAACbUlEQVR4nO2bQW7jMAxFP8cGslSAHqBHkW/QIw3mZvZReoAC0rKAjD8LiorTzKAImrhRQS2CxH4LAsQnxS9FiGvW8usqHHDeeeedd9555//HS10jgDwCi4joN2R7N+0Yj/M35iNJMgEyYRVEFmB5LgAwkCR5zt87HudvzGdT6HIcKFM+UH6nVQAAVdi7xuP8bfjx8tEqAFbhIsPl8PRo8Tt/Hc85FPDPEQCwWtf9vnic/xpv+g0EkOsPAYYiCEmfbVX8aPE7/8nabp4wEDF9+LB3kSTnR4vf+U8WzxcQCoBAkmlg3Vi35fntjK/6rfORCTYmgHMgAQzkbJzntze+7Z/XkQjvQoDafxFfBVxe3gQxHfeKx/nb8q3/NumearFZG16f++U3/RfR+i+ZADWxIotWas9vl7z13wRwBmpWT65kTGct2vPbK1/3yliO5lrpIQMGyoTqVD5w/M7/e1nlLapfFTEA7cS1PrdO7PrtjLf86qxboN+a01FrdpuEPb+d8TbXAps0WjsemrBdv53ybX91lto6MwEnu8P12yVvuQylulZMVbqb1jsH3z93yrfhp0BH33njdJQ2M/n82zmfD+ScD9XfUOs5HyiTvvX7V53yF+dHWoZD8yy1ert+O+X1fMHci6EQ+amIPglvAuSnAuSx7BSP83fhtcMmAMtxFTWc5zyibrz47vW5T37jP5uhMbRDfhOtnjl4ff4JfJuKEF+rfquSvyce57/EX9yPXV4SJCaAet0uj6077xGP8/fhg5mUyCM4Z5H6zGZimXaNx/nb8Bf3J89NDjtOcv+5U178/93OO++88847vzv/F1P/L1RufvZVAAAAAElFTkSuQmCC" alt="Código QR de este sitio">
+                        <p class="small text-secondary mt-2 mb-0">Escanea y guarda esta página</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Accesorios y tecnología en Santiago-->
+        <section class="py-5" id="tecnologia-santiago">
+            <div class="container mb-5">
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <h2 class="mb-3">Accesorios y tecnología en Santiago, hechas a mano en Santiago</h2>
+                        <p>En <strong>Tecnocentro</strong> encuentras <strong>cargadores USB-C en Santiago</strong>, <strong>celulares en Santiago</strong>, <strong>accesorios para celular en Santiago</strong>, <strong>soportes para laptop en Santiago</strong>, lámparas USB, baterías externas, audífonos Bluetooth y teclados inalámbricos. Somos tu <strong>tienda de tecnología en Santiago</strong> para comprar bien, sin vueltas: te asesoramos, pruebas el producto en el mall y te vas con garantía.</p>
+                        <p>Tenemos <strong>soportes para celular en Santiago</strong>, <strong>soportes para laptop</strong> y <strong>lámparas USB</strong>. Si buscas un <strong>regalo tecnológico en Santiago</strong>, un cargador para tu laptop o un accesorio para tu celular, escríbenos por WhatsApp y te ayudamos a elegir.</p>
+                        <p class="mb-0">Nos encuentras en distintos malls de Santiago. Esta página siempre
+                            muestra dónde estamos hoy, para que nos encuentres fácil.</p>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="p-5 rounded-4" style="background:#E8EFF7">
+                            <h3 class="h3 pb-2">¿Por qué elegir Tecnocentro?</h3>
+                            <ul class="mb-0">
+                                <li>Productos probados y con garantía.</li>
+                                <li>Precios claros y stock por WhatsApp.</li>
+                                <li>Asesoría para elegir el cargador o soporte correcto.</li>
+                                <li>Recogida fácil en el mall donde estamos.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Preguntas Frecuentes-->
+        <section class="py-5 bg-light" id="preguntas">
+            <div class="container py-5">
+                <h2 class="mb-4">Preguntas frecuentes</h2>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <h3 class="h4">¿Dónde compro cargadores y accesorios para celular en Santiago?</h3>
+                        <p class=" mb-0">En nuestro stand. Arriba en “Hoy estamos en” verás el
+                            mall y las fechas actuales, con botón para llegar con el mapa.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="h4">¿Qué cargador me recomiendan para mi celular o laptop?</h3>
+                        <p class="mb-0">El cargador GaN 65W es el favorito, porque sirve para celular y laptop. Dinos tu modelo por WhatsApp y te recomendamos el correcto.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="h4">¿Los celulares tienen garantía?</h3>
+                        <p class="mb-0">Sí. Todos nuestros celulares son revisados antes de la venta y tienen garantía. Te explicamos cobertura y plazos al momento de comprar.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="h4">¿Hacen pedidos por WhatsApp?</h3>
+                        <p class="mb-0">Sí. Toca “Consultar” en el producto que te guste y te llega
+                            el mensaje listo para enviar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--Footer-->
+    <footer class="py-4">
+        <div class="container small d-flex flex-wrap justify-content-center gap-2">
+            <span>Tecnocentro · 2026</span>
+            <span><a href="https://instagram.com/tecnocentro" target="_blank" rel="noopener"><i class="bi bi-instagram me-1"></i>@tecnocentro</a> · <a href="#" data-wsp="Hola%2C%20vi%20tu%20stand%20y%20quiero%20consultar%20por" target="_blank" rel="noopener">WhatsApp</a></span>
+            <span>Sitio diseñado por <a href="https://chaconmarketing.cl" target="_blank" rel="noopener">Chacón Marketing</a></span>
+        </div>
+    </footer>
+
+    <a class="btn btn-wsp flotante"
+        href="#" data-wsp="Hola%2C%20vi%20tu%20stand%20y%20quiero%20consultar%20por" target="_blank"
+        rel="noopener"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>document.querySelectorAll('#menuPrincipal .nav-link').forEach(function (a) { a.addEventListener('click', function () { var m = document.getElementById('menuPrincipal'); if (m && m.classList.contains('show')) { var b = document.querySelector('[data-bs-target="#menuPrincipal"]'); if (b) b.click(); } }) });</script>
+    <script>
+        /* ===== CONFIGURACIÓN POR CLIENTE ===== */
+        var WSP = "56912345678"; // WhatsApp con código de país, sin +
+        document.querySelectorAll('[data-wsp]').forEach(function (a) {
+            a.href = 'https://wa.me/' + WSP + '?text=' + a.getAttribute('data-wsp');
+        });
+    </script>
+</body>
+
+</html>
